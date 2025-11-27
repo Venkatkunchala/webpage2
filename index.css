@@ -1,0 +1,74 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Navbar */
+nav {
+    background: black;
+    display: flex;
+    gap: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* Home Section */
+.home {
+    height: 100vh;
+    color: white;
+    background: url("https://picsum.photos/1200/800?random=10") no-repeat center/cover;
+    text-align: center;
+}
+
+/* About Section */
+.about {
+    background: white;
+}
+
+/* Skill Bars */
+.skill .bar {
+    background: #ddd;
+      width: 100%;
+}
+
+.skill .bar div {
+    background: black;
+    height: 10px;
+}
+
+/* Portfolio Section */
+.portfolio {
+    background: #f0f0f0;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.gallery img {
+    width: 100%;
+    height: auto;
+}
+
+/* Contact Section */
+.contact {
+    background: white;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    border: 1px solid #000;
+}
+
+.contact-form button {
+    background: black;
+    color: white;
+    border: none;
+}
